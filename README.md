@@ -102,32 +102,7 @@ Features include:
 
 The application follows a modular full-stack architecture.
 
-```text
-                 USERS
-                   |
-                   v
-          Next.js Web Application
-             (React + TypeScript)
-                   |
-                   v
-             Backend API
-              (Node.js)
-                   |
-          +--------+--------+
-          |        |        |
-          v        v        v
-      PostgreSQL  Python   AWS S3
-      Database    Service  Storage
-                     |
-                     v
-              Document Engine
-                     |
-              DOCX Generation
-                     |
-                LibreOffice
-                     |
-                  PDF/DOCX
-```
+<img src="./Soryouth CRM System Architecture Diagram.png" width="800" alt="CRM Architecture">
 
 ### Application Components
 
@@ -331,26 +306,6 @@ pm2 restart soryouth-crm
 
 ---
 
-## 🎯 Project Objective
-
-Soryouth CRM aims to simplify and automate operational workflows within the solar EPC industry by integrating customer relationship management, sales operations, proposal generation, and project tracking into one unified platform.
-
-**From Lead Generation to Project Handover — Everything in One Place.**
-
----
-
-## 👥 Team
-
-**Team Name:** The Tech Savages
-
-**Institution:** G. V. Acharya Institute of Engineering & Technology
-
-**Project:** Soryouth CRM
-
----
-
 ## 📄 License & Usage
 
-This project was developed as a customized CRM solution for solar EPC business operations.
-
-Usage, redistribution, and modification rights are subject to the applicable project agreement and licensing terms.
+This project is licensed under the **MIT License**. You are free to use, modify, distribute, and commercially use this software, subject to the license terms.
